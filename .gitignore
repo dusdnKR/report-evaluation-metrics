@@ -1,2 +1,5 @@
-# incompleted
-cider
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+*.csv
