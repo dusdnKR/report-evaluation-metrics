@@ -19,12 +19,37 @@ Scoring generated reports against references usually means the same chores every
 
 ## Features
 
-| Metric | Columns | Backend |
-|:---:|---|---|
-| **BLEU** | `BLEU-1` … `BLEU-4` (sentence-level, smoothing method 1) | [NLTK](https://www.nltk.org/) |
-| **ROUGE** | `ROUGE-1`, `ROUGE-2`, `ROUGE-L` (F1, Porter stemming) | [rouge-score](https://github.com/google-research/google-research/tree/master/rouge) |
-| **BERTScore** | `BERTScore-P`, `BERTScore-R`, `BERTScore-F1` (batched) | [bert-score](https://github.com/Tiiiger/bert_score) |
-| **CIDEr** | `CIDEr` (IDF over the evaluated reference set) | [pycocoevalcap](https://github.com/salaniz/pycocoevalcap) |
+<table width="100%">
+<thead>
+<tr>
+<th align="center">Metric</th>
+<th width="10000">Columns</th>
+<th>Backend</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><strong>BLEU</strong></td>
+<td><code>BLEU-1</code> … <code>BLEU-4</code> (sentence-level, smoothing method 1)</td>
+<td><a href="https://www.nltk.org/">NLTK</a></td>
+</tr>
+<tr>
+<td align="center"><strong>ROUGE</strong></td>
+<td><code>ROUGE-1</code>, <code>ROUGE-2</code>, <code>ROUGE-L</code> (F1, Porter stemming)</td>
+<td><a href="https://github.com/google-research/google-research/tree/master/rouge">rouge-score</a></td>
+</tr>
+<tr>
+<td align="center"><strong>BERTScore</strong></td>
+<td><code>BERTScore-P</code>, <code>BERTScore-R</code>, <code>BERTScore-F1</code> (batched)</td>
+<td><a href="https://github.com/Tiiiger/bert_score">bert-score</a></td>
+</tr>
+<tr>
+<td align="center"><strong>CIDEr</strong></td>
+<td><code>CIDEr</code> (IDF over the evaluated reference set)</td>
+<td><a href="https://github.com/salaniz/pycocoevalcap">pycocoevalcap</a></td>
+</tr>
+</tbody>
+</table>
 
 - Section extraction handles either section order, stop headers such as `Note:`, and placeholder tokens such as `___`.
 - Several CSV columns can be joined into one text per side (e.g. `findings impression`).
